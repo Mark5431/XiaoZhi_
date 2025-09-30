@@ -1,0 +1,6 @@
+{
+  "model": "qwen-flash",
+  "messages": [
+    {"role": "user", "content": "What is the capital of France?"}
+  ]
+}
